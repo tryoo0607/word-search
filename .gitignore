@@ -1,0 +1,12 @@
+# .gitignore
+# Go 빌드 산출물
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 일반
+.DS_Store
